@@ -1,0 +1,5 @@
+In DB Browser, go to the "Execute SQL" tab.
+
+Type: DELETE FROM security_ledger;
+
+Click the Play icon (Execute) and then click Write Changes.
